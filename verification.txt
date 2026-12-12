@@ -1,0 +1,247 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+314f5acab3074d1263363457a3155effc81d9c8cf11ad32d295c9b25463ae9cd CoreG.lean
+$ lean -o CoreG.olean CoreG.lean
+exit 0
+98da933362170b4b0a1d613472d400e627e4fa8016df6470a558c5982a7d1b86 ParityG.lean
+$ lean -o ParityG.olean ParityG.lean
+exit 0
+7034018d44bff34ec1a54b787b8918ab47d369083360cd433b8693dbf24117d7 Ordinary.lean
+$ lean -o Ordinary.olean Ordinary.lean
+exit 0
+4a3097d507f2fdcf9ee8a229fe966b5cbc0d27202912db482b533e0169f3d50c Streams.lean
+$ lean -o Streams.olean Streams.lean
+exit 0
+9e84137e565f6f1dc395eb4a5bc9e621184cac24e36390d1c76ecbdc57bda40c Realize.lean
+$ lean -o Realize.olean Realize.lean
+exit 0
+6b163cd718a5ac0196ebb96ad5fc276178b3af6f2c8737cac7bce75baca1cb5e Spikes.lean
+$ lean -o Spikes.olean Spikes.lean
+exit 0
+385de7d076fd7c83618e07047c471c50b2eade168315fc45b40601b77a07be6a Freeze.lean
+$ lean -o Freeze.olean Freeze.lean
+exit 0
+1d7e99a000ec84a101da64cc77ec4d129ef9b8675e8d46ab6686ca5fe8400164 Cover.lean
+$ lean -o Cover.olean Cover.lean
+exit 0
+c1b6d931be488caaeb590a05856dc536c3e1e488f71f7b7b751a690f17700b7c Pulse.lean
+$ lean -o Pulse.olean Pulse.lean
+exit 0
+99f58df4c27c8041662107aedfb3fd99456fc06c44270be3ff6122aed2cdc97a Testing.lean
+$ lean -o Testing.olean Testing.lean
+exit 0
+273114b4d5559c9dedf71ee1e241c74de46076843c11339af875267d8fa0c228 Size.lean
+$ lean -o Size.olean Size.lean
+exit 0
+550222997aa774b91700ad7cf67ba15d92eea7f8224b8ff6a2b89dae6b2aa6b8 Collapse.lean
+$ lean -o Collapse.olean Collapse.lean
+exit 0
+8981616f650a6d9bfd5b855cebca1a122c5afcd3abfab4f3c1404a86b36061ff Finite.lean
+$ lean -o Finite.olean Finite.lean
+exit 0
+b01b2d30a3155b2177f54a3a463139f49c27307c52e8459b681a481874677006 Ring.lean
+$ lean -o Ring.olean Ring.lean
+exit 0
+8964ee46775277b28b2053b8de16a3966b6c9eaf7ebd124061a383858d8abfec Delay.lean
+$ lean -o Delay.olean Delay.lean
+exit 0
+6f79a07450a24bc24554bb726cd4c0146c4430cea69c8dd51932f1a829085a89 FirstGap.lean
+$ lean -o FirstGap.olean FirstGap.lean
+exit 0
+1780df7c4f2d74f311b58b38933e359c1a7d95b795601cbd60f16e0c4b73b372 Extremal.lean
+$ lean -o Extremal.olean Extremal.lean
+exit 0
+b1cbff17373b5b908a042b0745508ca7840db6faf56e4200e06a10ed83d8b321 Results.lean
+$ lean -o Results.olean Results.lean
+exit 0
+973737c577ca8e86b54d5eb8d9d5a94860eba36725e7608c4f5bb9096835beec Audit.lean
+$ lean -o Audit.olean Audit.lean
+'Gilbreath.Seq' does not depend on any axioms
+'Gilbreath.gap' does not depend on any axioms
+'Gilbreath.row' does not depend on any axioms
+'Gilbreath.row_zero' does not depend on any axioms
+'Gilbreath.step' does not depend on any axioms
+'Gilbreath.add_row' depends on axioms: [Quot.sound]
+'Gilbreath.Binary' does not depend on any axioms
+'Gilbreath.Live' does not depend on any axioms
+'Gilbreath.Eventually' does not depend on any axioms
+'Gilbreath.Good' does not depend on any axioms
+'Gilbreath.Active' does not depend on any axioms
+'Gilbreath.Dyadic' does not depend on any axioms
+'Gilbreath.tail' does not depend on any axioms
+'Gilbreath.put' does not depend on any axioms
+'Gilbreath.gap_parity' depends on axioms: [propext, Quot.sound]
+'Gilbreath.row_pow_parity' depends on axioms: [propext, Quot.sound]
+'Gilbreath.zero_from_left' depends on axioms: [propext]
+'Gilbreath.dyadic_of_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.even_of_dyadic' depends on axioms: [propext, Quot.sound]
+'Gilbreath.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.numbers' does not depend on any axioms
+'Gilbreath.Full' does not depend on any axioms
+'Gilbreath.Settles' does not depend on any axioms
+'Gilbreath.numbers_next' depends on axioms: [propext, Quot.sound]
+'Gilbreath.numbers_increasing' depends on axioms: [propext, Quot.sound]
+'Gilbreath.numbers_odd' depends on axioms: [propext, Quot.sound]
+'Gilbreath.ordinary_gaps' depends on axioms: [propext, Quot.sound]
+'Gilbreath.interior' depends on axioms: [propext, Quot.sound]
+'Gilbreath.ordinaryEdge' does not depend on any axioms
+'Gilbreath.edge_zero' does not depend on any axioms
+'Gilbreath.edge_one' depends on axioms: [propext, Quot.sound]
+'Gilbreath.edge_next' depends on axioms: [propext, Quot.sound]
+'Gilbreath.edge_odd' depends on axioms: [propext, Quot.sound]
+'Gilbreath.edge_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.good_of_settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.edge_nonincrease' depends on axioms: [propext, Quot.sound]
+'Gilbreath.settles_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.col' does not depend on any axioms
+'Gilbreath.Runs' does not depend on any axioms
+'Gilbreath.Small' does not depend on any axioms
+'Gilbreath.extend' does not depend on any axioms
+'Gilbreath.put_shift' does not depend on any axioms
+'Gilbreath.put_runs' does not depend on any axioms
+'Gilbreath.live_left' depends on axioms: [propext, Quot.sound]
+'Gilbreath.run_bound' depends on axioms: [propext, Quot.sound]
+'Gilbreath.put_good' depends on axioms: [propext, Quot.sound]
+'Gilbreath.extend_good' depends on axioms: [propext, Quot.sound]
+'Gilbreath.parity_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.pull_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.good_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.integrate' does not depend on any axioms
+'Gilbreath.row_integrate' depends on axioms: [propext, Quot.sound]
+'Gilbreath.realize' depends on axioms: [propext, Quot.sound]
+'Gilbreath.col_even_of_dyadic' depends on axioms: [propext, Quot.sound]
+'Gilbreath.Coded' does not depend on any axioms
+'Gilbreath.Spikes' does not depend on any axioms
+'Gilbreath.xorPrimitive' does not depend on any axioms
+'Gilbreath.xorPrimitive_binary' depends on axioms: [propext, Quot.sound]
+'Gilbreath.xorPrimitive_row' depends on axioms: [propext, Quot.sound]
+'Gilbreath.coded_binary' depends on axioms: [propext, Quot.sound]
+'Gilbreath.coded_prefix' depends on axioms: [propext, Quot.sound]
+'Gilbreath.spikeStream' depends on axioms: [propext]
+'Gilbreath.spikeStream_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.spikeStream_spacing' depends on axioms: [propext, Quot.sound]
+'Gilbreath.spikeStream_spikes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.coded_spikes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.mass' does not depend on any axioms
+'Gilbreath.run_loss' depends on axioms: [propext, Quot.sound]
+'Gilbreath.frozen_bad' depends on axioms: [propext, Quot.sound]
+'Gilbreath.all_put_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.active_of_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.numbers_injective' depends on axioms: [propext, Quot.sound]
+'Gilbreath.normalize_unique' depends on axioms: [propext, Quot.sound]
+'Gilbreath.bits' does not depend on any axioms
+'Gilbreath.Covers' does not depend on any axioms
+'Gilbreath.cover_shift' does not depend on any axioms
+'Gilbreath.cover_parity' depends on axioms: [propext, Quot.sound]
+'Gilbreath.cover_triangle' depends on axioms: [propext, Quot.sound]
+'Gilbreath.cover_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.good_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.spike_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.spike_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.Tracks' does not depend on any axioms
+'Gilbreath.tracks_live' depends on axioms: [propext, Quot.sound]
+'Gilbreath.spike_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.Robust' does not depend on any axioms
+'Gilbreath.Passes' does not depend on any axioms
+'Gilbreath.robust_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.robust_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.robust_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.spikes_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.pulse_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.optimal_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.branch' does not depend on any axioms
+'Gilbreath.branch_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.branch_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.cover_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.suite' does not depend on any axioms
+'Gilbreath.suite_size' depends on axioms: [propext]
+'Gilbreath.suite_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.suite_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.test_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.test_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.Repeats' does not depend on any axioms
+'Gilbreath.Scaled' does not depend on any axioms
+'Gilbreath.budget' does not depend on any axioms
+'Gilbreath.block_eq' depends on axioms: [propext, Quot.sound]
+'Gilbreath.scaled_rows' depends on axioms: [propext, Quot.sound]
+'Gilbreath.collapse_bound' depends on axioms: [propext, Quot.sound]
+'Gilbreath.scaled_parents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.scaled_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.collapse_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.budget_ge' does not depend on any axioms
+'Gilbreath.budget_shift' does not depend on any axioms
+'Gilbreath.collapse_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.collapse_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.Period' does not depend on any axioms
+'Gilbreath.period_mod_offset' depends on axioms: [propext]
+'Gilbreath.periodic_repeats' depends on axioms: [propext, Quot.sound]
+'Gilbreath.budget_const' does not depend on any axioms
+'Gilbreath.Screen' does not depend on any axioms
+'Gilbreath.screen_shorten' does not depend on any axioms
+'Gilbreath.screen_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.full_of_screen_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.screen_zero_triangle' depends on axioms: [propext, Quot.sound]
+'Gilbreath.screen_scaled_zero' depends on axioms: [propext, Quot.sound]
+'Gilbreath.screen_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.screen_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.screen_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.periodic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.screen_ring_zero' depends on axioms: [propext, Quot.sound]
+'Gilbreath.periodic_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.three_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ring_gap_mod' depends on axioms: [propext, Quot.sound]
+'Gilbreath.ring_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ring_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ring_screen_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ring_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ring_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ring_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.late' does not depend on any axioms
+'Gilbreath.point' does not depend on any axioms
+'Gilbreath.late_period' depends on axioms: [propext]
+'Gilbreath.late_bound' does not depend on any axioms
+'Gilbreath.early_zeros' depends on axioms: [propext, Quot.sound]
+'Gilbreath.parity_match' depends on axioms: [propext, Quot.sound]
+'Gilbreath.late_mod' depends on axioms: [propext, Quot.sound]
+'Gilbreath.point_odd' depends on axioms: [propext, Quot.sound]
+'Gilbreath.late_zero' depends on axioms: [propext, Quot.sound]
+'Gilbreath.late_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.late_last' depends on axioms: [propext, Quot.sound]
+'Gilbreath.delayed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.late_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.Shield' does not depend on any axioms
+'Gilbreath.binary_edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.ternary_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.physical_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.first_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.LastCase' does not depend on any axioms
+'Gilbreath.extreme_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.extreme_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.divisor_two_power' depends on axioms: [propext, Quot.sound]
+'Gilbreath.extreme_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.last_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.Through' does not depend on any axioms
+'Gilbreath.screen_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.recurrence_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.recurrence_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.period_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.sharp_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.equality_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.outside_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.minimal_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.binary_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.recurrent_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gilbreath.late_least_period' depends on axioms: [propext, Quot.sound]
+exit 0
+PASS 138 theorems and 42 definitions/abbreviations
+Axioms in use ['Classical.choice', 'Quot.sound', 'propext']
+Results imports checked against 18 modules including itself
+$ leanchecker --fresh --verbose Results
+replaying Results with --fresh
+exit 0
+PASS fresh kernel replay for all project modules and imports
